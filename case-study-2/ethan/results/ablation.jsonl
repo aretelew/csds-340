@@ -1,0 +1,56 @@
+{"config": "full", "ncol": 214, "model": "lda", "window": 1, "micro": 0.9719823450393399, "macro": 0.9758099493214824}
+{"config": "full", "ncol": 214, "model": "lda", "window": 5, "micro": 0.9869506812511993, "macro": 0.9874675059730674}
+{"config": "full", "ncol": 214, "model": "lr", "window": 1, "micro": 0.9639224716944925, "macro": 0.9681021008364543}
+{"config": "full", "ncol": 214, "model": "lr", "window": 5, "micro": 0.9827288428324698, "macro": 0.9840028186226711}
+{"config": "-time_axes", "ncol": 106, "model": "lda", "window": 1, "micro": 0.9702552293225869, "macro": 0.9747309624273495}
+{"config": "-time_axes", "ncol": 106, "model": "lda", "window": 5, "micro": 0.9850316637881406, "macro": 0.9856747704091339}
+{"config": "-time_axes", "ncol": 106, "model": "lr", "window": 1, "micro": 0.9656495874112455, "macro": 0.9691888185133947}
+{"config": "-time_axes", "ncol": 106, "model": "lr", "window": 5, "micro": 0.9861830742659757, "macro": 0.9867228477183517}
+{"config": "-time_mag", "ncol": 178, "model": "lda", "window": 1, "micro": 0.9669928996353866, "macro": 0.971056767161346}
+{"config": "-time_mag", "ncol": 178, "model": "lda", "window": 5, "micro": 0.9823450393398581, "macro": 0.9825041497395824}
+{"config": "-time_mag", "ncol": 178, "model": "lr", "window": 1, "micro": 0.9545192861255037, "macro": 0.9570344250023105}
+{"config": "-time_mag", "ncol": 178, "model": "lr", "window": 5, "micro": 0.9781232009211284, "macro": 0.9790562367435731}
+{"config": "-freq_axes", "ncol": 166, "model": "lda", "window": 1, "micro": 0.9687200153521397, "macro": 0.9738198863343254}
+{"config": "-freq_axes", "ncol": 166, "model": "lda", "window": 5, "micro": 0.9844559585492227, "macro": 0.9856015619695806}
+{"config": "-freq_axes", "ncol": 166, "model": "lr", "window": 1, "micro": 0.9621953559777393, "macro": 0.9656987237435332}
+{"config": "-freq_axes", "ncol": 166, "model": "lr", "window": 5, "micro": 0.9836883515639993, "macro": 0.9846424357081479}
+{"config": "-freq_mag", "ncol": 198, "model": "lda", "window": 1, "micro": 0.9650738821723278, "macro": 0.9704216095396195}
+{"config": "-freq_mag", "ncol": 198, "model": "lda", "window": 5, "micro": 0.9825369410861639, "macro": 0.9840671637511283}
+{"config": "-freq_mag", "ncol": 198, "model": "lr", "window": 1, "micro": 0.959316829783151, "macro": 0.9640847042986186}
+{"config": "-freq_mag", "ncol": 198, "model": "lr", "window": 5, "micro": 0.9792746113989637, "macro": 0.9811908899482246}
+{"config": "-corr", "ncol": 208, "model": "lda", "window": 1, "micro": 0.9721742467856457, "macro": 0.9758393664017292}
+{"config": "-corr", "ncol": 208, "model": "lda", "window": 5, "micro": 0.9848397620418347, "macro": 0.9857684533676613}
+{"config": "-corr", "ncol": 208, "model": "lr", "window": 1, "micro": 0.9675686048743044, "macro": 0.9712083478969026}
+{"config": "-corr", "ncol": 208, "model": "lr", "window": 5, "micro": 0.9865668777585878, "macro": 0.9864419990214418}
+{"config": "only time_axes", "ncol": 108, "model": "lda", "window": 1, "micro": 0.9424294761082326, "macro": 0.9515430167357813}
+{"config": "only time_axes", "ncol": 108, "model": "lda", "window": 5, "micro": 0.9729418537708693, "macro": 0.9755770041907793}
+{"config": "only time_axes", "ncol": 108, "model": "lr", "window": 1, "micro": 0.948570331990021, "macro": 0.9514059650454403}
+{"config": "only time_axes", "ncol": 108, "model": "lr", "window": 5, "micro": 0.9698714258299751, "macro": 0.9702918636227271}
+{"config": "only time_mag", "ncol": 36, "model": "lda", "window": 1, "micro": 0.9055843408175015, "macro": 0.9235582035699155}
+{"config": "only time_mag", "ncol": 36, "model": "lda", "window": 5, "micro": 0.9585492227979274, "macro": 0.9646060360744286}
+{"config": "only time_mag", "ncol": 36, "model": "lr", "window": 1, "micro": 0.9261178276722317, "macro": 0.9379328033404227}
+{"config": "only time_mag", "ncol": 36, "model": "lr", "window": 5, "micro": 0.9616196507388217, "macro": 0.9651405152215157}
+{"config": "only freq_axes", "ncol": 48, "model": "lda", "window": 1, "micro": 0.9101899827288428, "macro": 0.9174454259765491}
+{"config": "only freq_axes", "ncol": 48, "model": "lda", "window": 5, "micro": 0.9583573210516215, "macro": 0.9582991646496192}
+{"config": "only freq_axes", "ncol": 48, "model": "lr", "window": 1, "micro": 0.9157551333717137, "macro": 0.9260686152508019}
+{"config": "only freq_axes", "ncol": 48, "model": "lr", "window": 5, "micro": 0.9618115524851275, "macro": 0.9659911709544436}
+{"config": "only freq_mag", "ncol": 16, "model": "lda", "window": 1, "micro": 0.8875455766647476, "macro": 0.8910417346538679}
+{"config": "only freq_mag", "ncol": 16, "model": "lda", "window": 5, "micro": 0.9397428516599501, "macro": 0.9374656821540767}
+{"config": "only freq_mag", "ncol": 16, "model": "lr", "window": 1, "micro": 0.9046248320859721, "macro": 0.9151403258004952}
+{"config": "only freq_mag", "ncol": 16, "model": "lr", "window": 5, "micro": 0.95048934945308, "macro": 0.9537577534754549}
+{"config": "only corr", "ncol": 6, "model": "lda", "window": 1, "micro": 0.3774707349836883, "macro": 0.2799063432120315}
+{"config": "only corr", "ncol": 6, "model": "lda", "window": 5, "micro": 0.38936864325465365, "macro": 0.2785925198716627}
+{"config": "only corr", "ncol": 6, "model": "lr", "window": 1, "micro": 0.3744003070427941, "macro": 0.27538225390723825}
+{"config": "only corr", "ncol": 6, "model": "lr", "window": 5, "micro": 0.3876415275379006, "macro": 0.2773504048208968}
+{"config": "mags only", "ncol": 52, "model": "lda", "window": 1, "micro": 0.957397812320092, "macro": 0.9634339546053123}
+{"config": "mags only", "ncol": 52, "model": "lda", "window": 5, "micro": 0.9788908079063519, "macro": 0.9801031065849211}
+{"config": "mags only", "ncol": 52, "model": "lr", "window": 1, "micro": 0.9635386682018806, "macro": 0.966938202666939}
+{"config": "mags only", "ncol": 52, "model": "lr", "window": 5, "micro": 0.9811936288620227, "macro": 0.9814598750070456}
+{"config": "mags + time_axes", "ncol": 160, "model": "lda", "window": 1, "micro": 0.9687200153521398, "macro": 0.9739095143386067}
+{"config": "mags + time_axes", "ncol": 160, "model": "lda", "window": 5, "micro": 0.9825369410861639, "macro": 0.9839419856967887}
+{"config": "mags + time_axes", "ncol": 160, "model": "lr", "window": 1, "micro": 0.9671848013816926, "macro": 0.9684943463022201}
+{"config": "mags + time_axes", "ncol": 160, "model": "lr", "window": 5, "micro": 0.9861830742659757, "macro": 0.985905632995879}
+{"config": "mags + freq_axes", "ncol": 100, "model": "lda", "window": 1, "micro": 0.9691038188447516, "macro": 0.9737448686751099}
+{"config": "mags + freq_axes", "ncol": 100, "model": "lda", "window": 5, "micro": 0.9831126463250816, "macro": 0.9845631759652798}
+{"config": "mags + freq_axes", "ncol": 100, "model": "lr", "window": 1, "micro": 0.9677605066206102, "macro": 0.9709070318041461}
+{"config": "mags + freq_axes", "ncol": 100, "model": "lr", "window": 5, "micro": 0.9884858952216465, "macro": 0.9887575060467139}
