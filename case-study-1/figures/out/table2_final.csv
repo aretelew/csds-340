@@ -1,0 +1,5 @@
+Model,"AUC, mean ± SD","TPR at 1% FPR, mean ± SD"
+LR alone,0.9083 ± 0.0004,0.469 ± 0.006
+LR averaged over three transformations,0.9053 ± 0.0004,0.401 ± 0.011
+LR + RF,0.9099 ± 0.0005,0.494 ± 0.010
+LR + RBF SVM + RF (final),0.9107 ± 0.0004,0.473 ± 0.006

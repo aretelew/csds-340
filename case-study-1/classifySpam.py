@@ -1,16 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Spam classifier for CSDS 340 Case Study 1: an equal-weight ensemble of
-logistic regression, an RBF kernel SVM and a random forest.
-
-The models score on different scales, so each model's test scores are
-converted to z-scores using the mean and standard deviation of its 5-fold
-cross-validation scores on the training set. The final score is the average
-of the three z-scores.
-
-Requires scikit-learn 1.4 or newer (random forest with missing values).
-"""
-
 import numpy as np
 from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.ensemble import RandomForestClassifier
@@ -21,8 +8,6 @@ from sklearn.preprocessing import FunctionTransformer, StandardScaler
 from sklearn.svm import SVC
 
 MODEL_NAMES = ["logistic_regression", "svm", "random_forest"]
-
-
 def replaceMissingWithNan(features):
     features = np.array(features, dtype=float, copy=True)
     features[features == -1] = np.nan
@@ -33,23 +18,18 @@ def logTransform(features):
     features = replaceMissingWithNan(features)
     return np.log1p(10000 * features)
 
-
 class LogTransformAndFillMissing(BaseEstimator, TransformerMixin):
-    """Log-transform the features and fill missing values with the training
-    mean of each (log-transformed) feature."""
 
     def fit(self, X, y=None):
         logFeatures = logTransform(X)
         self.columnMeans_ = np.nanmean(logFeatures, axis=0)
         return self
-
+    
     def transform(self, X):
         logFeatures = logTransform(X)
         isMissing = np.isnan(logFeatures)
         filledFeatures = np.where(isMissing, self.columnMeans_, logFeatures)
         return filledFeatures
-
-
 def makeModel(name):
     if name == "logistic_regression":
         return make_pipeline(
@@ -66,7 +46,6 @@ def makeModel(name):
         )
 
     if name == "random_forest":
-        # One random feature per split (max_features=1) beat sqrt and 2 in CV
         return make_pipeline(
             FunctionTransformer(replaceMissingWithNan),
             RandomForestClassifier(
@@ -77,16 +56,12 @@ def makeModel(name):
                 n_jobs=-1,
             ),
         )
-
     raise ValueError(f"Unknown model name: {name}")
-
 
 def getSpamScores(name, model, features):
     if name == "random_forest":
         return model.predict_proba(features)[:, 1]
     return model.decision_function(features)
-
-
 def getCrossValidationScores(name, trainFeatures, trainLabels):
     folds = StratifiedKFold(n_splits=5, shuffle=True, random_state=0)
     cvScores = np.empty(len(trainLabels))
@@ -98,8 +73,6 @@ def getCrossValidationScores(name, trainFeatures, trainLabels):
         cvScores[heldOutIndices] = heldOutScores
 
     return cvScores
-
-
 def predictTest(trainFeatures, trainLabels, testFeatures):
     trainFeatures = np.asarray(trainFeatures, dtype=float)
     trainLabels = np.asarray(trainLabels)
@@ -121,13 +94,11 @@ def predictTest(trainFeatures, trainLabels, testFeatures):
     return finalScores
 
 
-# Run this code only if being used as a script, not being imported
 if __name__ == "__main__":
     from pathlib import Path
     from sklearn.metrics import roc_auc_score, roc_curve
 
     def tprAtFPR(labels, outputs, desiredFPR=0.01):
-        """Same calculation as evaluateClassifier.py."""
         fpr, tpr, thres = roc_curve(labels, outputs)
         maxFprIndex = np.where(fpr <= desiredFPR)[0][-1]
         fprBelow = fpr[maxFprIndex]

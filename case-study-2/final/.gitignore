@@ -1,0 +1,4 @@
+cache/
+# Notes stay local; only READMEs are committed
+*.md
+!README.md

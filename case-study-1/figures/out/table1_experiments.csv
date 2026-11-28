@@ -1,0 +1,12 @@
+Experiment/model,AUC,TPR at 1% FPR,Decision or lesson
+"Block A: preprocessing (P1, 5 repeats)",,,
+"LR, raw features, mean imputation",0.8928 ± 0.0005,0.317 ± 0.022,Baseline
+"LR, log(1+100x), mean imputation",0.9095 ± 0.0006,0.398 ± 0.006,Transform helps
+"LR, log(1+100x), mean imputation + missing indicators",0.9050 ± 0.0006,0.365 ± 0.018,Indicators did not improve results
+"LR, log(1+10,000x), mean imputation",0.9219 ± 0.0009,0.513 ± 0.011,Retained transformation
+"Block B: model families (P2, 10 repeats)",,,
+"LR, C=0.1",0.9223 ± 0.0008,0.529 ± 0.028,Strong linear baseline
+"RBF SVM, C=30, gamma=0.001",0.9228 ± 0.0009,0.487 ± 0.015,Similar to LR
+"kNN, k=151, distance-weighted",0.9044 ± 0.0011,0.493 ± 0.009,Lower performance than leading models
+"Decision tree, depth 8, min leaf 20",0.8611 ± 0.0065,0.196 ± 0.020,Much lower performance
+"RF, 1,000 trees, max_features=1",0.9167 ± 0.0014,0.541 ± 0.030,Strong detection at 1% FPR
