@@ -2,15 +2,7 @@
 """
 Human activity recognition from smartphone IMU data.
 
-Pipeline:
-  1. Feature extraction: summary statistics of each 1-minute window, computed
-     on the 6 sensor axes plus the magnitudes of acceleration and rotation
-     (time-domain stats, frequency-domain stats, within-sensor correlations;
-     214 features in total).
-  2. Standardize features, then Linear Discriminant Analysis (default
-     settings; no hyperparameters).
-  3. Temporal smoothing: centered moving average of the predicted class
-     probabilities over 5 consecutive windows, then take the most likely class.
+Created by Ethan & Anthony
 
 Only uses the test *data* (for smoothing over time), never test labels.
 """
